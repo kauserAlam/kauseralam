@@ -16,7 +16,7 @@ I don’t just trade markets. I architect winning systems and scalable platforms
 - Upwork: [Upwork Profile](https://www.upwork.com/freelancers/kauseralam)
 - MQL5 Store: [MQL5 Seller Profile](https://www.mql5.com/en/users/kauseralame/seller)
 - LinkedIn: [linkedin.com/in/kauseralamofficial](https://www.linkedin.com/in/kauseralamofficial/)
-- Email: kauser@kauseralam.com
+- Email: hi@kauseralam.com
 
 ---
 
